@@ -1,0 +1,43 @@
+{
+  "name": "@harshinprogress14226-oss/join-lens",
+  "version": "0.1.0",
+  "description": "Predict CSV join cardinality, detect missing keys and flag fan-out.",
+  "license": "MIT",
+  "main": "./core.js",
+  "types": "./core.d.ts",
+  "exports": {
+    ".": {
+      "types": "./core.d.ts",
+      "require": "./core.js",
+      "import": "./core.mjs",
+      "default": "./core.js"
+    }
+  },
+  "files": [
+    "core.js",
+    "core.mjs",
+    "core.d.ts",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/harshinprogress14226-oss/join-lens.git"
+  },
+  "keywords": [
+    "csv",
+    "data-quality",
+    "join",
+    "cardinality",
+    "analytics"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}
